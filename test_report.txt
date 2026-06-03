@@ -1,0 +1,43 @@
+case test 1:
+const wallet = new SecureWallet("Anh", 1000);
+wallet.withdraw(-500);
+console.log(wallet.withdraw(-500));
+console.log(wallet.getBalance());
+Số tiền rút không hợp lệ
+1000
+case test 2:
+const wallet = new SecureWallet("Anh", 1000);
+wallet.withdraw(-500);
+console.log(wallet.withdraw(-500));
+console.log(wallet.getBalance());
+Số tiền rút không hợp lệ
+1000
+case test 3:
+const wallet2 = new SecureWallet("Anh", 1000);
+wallet2.withdraw(1500);
+console.log(wallet2.withdraw(-500));
+console.log(wallet2.getBalance());
+Số tiền rút không hợp lệ
+1000
+case test 4:
+const wallet3 = new SecureWallet("Anh", 1000);
+wallet3.withdraw("500");
+wallet3.withdraw("abc");
+wallet3.withdraw(null);
+wallet3.withdraw(undefined);
+console.log(wallet3.withdraw(-500));
+console.log(wallet3.getBalance());
+Số tiền rút không hợp lệ
+1000
+case test 5:
+const wallet4 = new SecureWallet("Anh", 1000);
+wallet4.withdraw(Infinity);
+wallet4.withdraw(-Infinity);
+wallet4.withdraw(NaN);
+console.log(wallet4.withdraw(-500));
+console.log(wallet4.getBalance());
+Số tiền rút không hợp lệ
+1000
+case test 6:
+wallet5.#balance = 1000000;
+SyntaxError: Private field '#balance' must be declared in an enclosing class
